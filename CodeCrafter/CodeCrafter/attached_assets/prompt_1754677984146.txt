@@ -1,0 +1,118 @@
+
+
+ADVANCED FEATURES POS-ACCOUNTING SYSTEM SOFTWARE FOR AUTOZ (Car Oils etc.)
+name "AHAD AUTOZ"
+
+- **Frontend**: HTML, CSS, JavaScript (vanilla or with libraries)
+- **Backend**: PHP (procedural or OOP)
+- **Database**: MySQL Server (not SQLite)
+- **Goal**: Build first as a web software, then convert to desktop app using Electron.js
+
+Please generate a modular, scalable, and responsive codebase with the following features:
+
+---
+
+🔹 **Core Modules:**
+
+1. **Admin Login Panel**
+   - Secure login with plain text password (PHP + MySQL)
+   - Session management
+
+2. **Sales (Invoices)**
+   -there invoice generating table (50 rows with vscroll bar) format builten,7 rows shows on screen..
+   -customer Field work as search suggestion list
+   - Product search in produuct field and auto-fill with price
+   - Quantity input + dynamic total
+   - Discount, tax, and grand total calculation
+   - Invoice saving to database
+   - Printable thermal receipt with date/time and branding "AHAD AUTOZ" footer "SDH-SOFWTARE : Faraz Ali Tunio Contact 0345-3853040"
+   - Deduct from Stock.
+   -Use Advanced Data Validation Rules and Conditional Formatting.
+
+3. **Purchases**
+   -same features like sales
+   - Add products purchased from suppliers
+   - Store cost price, quantity, purchase date
+   - Update stock levels
+   -Stock Management System Integrated with Different Rates Profit calculation.
+   - work on FIFO SYSTEM Rule.
+
+
+4. **Inventory Management**
+   - CRUD for products
+   - Stock-in / stock-out logs
+   - Low-stock alerts
+   - Full Stock Management System with Advanced Features and Profit Calculation for Different rates.
+
+5. **Customers Module**
+   - Add/manage customer profiles
+   - Transaction history per customer
+   - Customer balance
+   - Smart Cards Report
+   
+6. **Suppliers Module**
+   - Add/manage suppliers
+   - Purchase history per supplier
+   - Due amounts
+
+7. **Accounts & Ledger System**
+   - Day Book (daily income/expense)
+   - Cash In / Cash Out logs
+   - Smart summary cards (Daily Sales, Expense, Net Profit)
+
+8. **Reports**
+   - Sales Report (Daily, Weekly, Monthly)
+   - Purchase Report
+   - Profit/Loss Report
+   - Filter by date range, product, customer, etc.
+
+9. **User Management**
+   - Add/remove users (admin, cashier)
+   - Assign roles/permissions
+
+10. **Settings**
+    - Business info (name, logo, address)
+    - Invoice print template customization
+
+---
+
+🔹 **DASHBAORD-Frontend UI Requirements:**
+- Responsive layout (desktop/tablet)
+- Modern cards, charts (use Chart.js or similar)
+- Sidebar with icon menus & submenus switchable animated
+- Toast alerts (success/error)
+-notification of Dues of Customer and Suppliers
+- Modals for forms
+- Smart filters on all report tables
+-smart cards for daily sales, expense, net profit
+
+---
+
+🔹 **Technical Requirements:**
+- Clean modular code
+- Use MySQL SERVER.
+- Secure authentication
+- All inputs validated, Fully Conditional Formatting and sanitized
+- Separate files for config/db connection
+- Easy export to Electron.js later
+
+---
+
+Start by generating the **ADMIN folder and database** (MYSQL server,root,"Faraz*786*"), then provide one module at a time starting with:
+**Admin Login Panel (with DB schema, form, PHP backend, and sessions)**
+
+Also include:
+- MySQL schema/tables for all modules
+- Comments in code for clarity
+- ONLY USE CSS for design.
+- Use JSON for perfect and fast DATA responsiveness.
+
+
+Use Advanced Features and Functionalities:
+
+Make sure it's easily portable to Electron.js in the future for desktop usage.
+
+Note:Use Keyboard Controls as can be use fastly
+
+Note: don't build complex structure of folders (only one folder Admin):
+Note: build all code (html,css,Use advanced JS with Fast and Best Logical Calculation and tricks) in php file for each module.

@@ -1,0 +1,70 @@
+{
+  "name": "ahad-autoz-pos",
+  "version": "1.0.0",
+  "description": "AHAD AUTOZ - Point of Sale and Accounting System",
+  "main": "electron/main.js",
+  "homepage": "./",
+  "scripts": {
+    "electron": "electron .",
+    "electron-dev": "concurrently \"python app_mysql.py\" \"wait-on http://localhost:5000 && electron .\"",
+    "build-electron": "electron-builder",
+    "dist": "electron-builder --publish=never",
+    "pack": "electron-builder --dir",
+    "postinstall": "electron-builder install-app-deps"
+  },
+  "build": {
+    "appId": "com.ahadautoz.pos",
+    "productName": "AHAD AUTOZ POS",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "electron/**/*",
+      "static/**/*",
+      "templates/**/*",
+      "admin/**/*",
+      "*.py",
+      "config.py",
+      "models.py",
+      "app_mysql.py",
+      "!**/__pycache__",
+      "!**/node_modules/**/README.md",
+      "!**/node_modules/**/CHANGELOG.md"
+    ],
+    "extraResources": [
+      {
+        "from": "python-portable",
+        "to": "python",
+        "filter": ["**/*"]
+      }
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "electron/assets/icon.ico"
+    },
+    "mac": {
+      "target": "dmg",
+      "icon": "electron/assets/icon.icns"
+    },
+    "linux": {
+      "target": "AppImage",
+      "icon": "electron/assets/icon.png"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
+    }
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "electron": "^26.2.4",
+    "electron-builder": "^24.6.4",
+    "wait-on": "^7.0.1"
+  },
+  "dependencies": {
+    "electron-store": "^8.1.0",
+    "node-fetch": "^3.3.2"
+  }
+}
